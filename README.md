@@ -1,5 +1,7 @@
 # Möbius symmetry groups of real curves of bidegree (n,n) on the ellipsoid
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-16-000041.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000041)
+
 Draft note and scripts by Carlo Perassi. Not refereed by humans. Prepared with AI assistance (Claude); every statement is to be checked.
 
 Repository: https://github.com/carlok/moebius-symmetry-curves-lean
@@ -7,6 +9,8 @@ Repository: https://github.com/carlok/moebius-symmetry-curves-lean
 ## Formalized in Lean
 
 The bound |F| ≤ 4n for cyclic or dihedral holomorphic part, and its sharpness, in the sense that for every n ≥ 2 some curve and group attain 4n (Theorem 4 and the existential consequence of Theorem 8 below), are proved in Lean 4 as one theorem, `sharp_four_n_bound`, with no cited result assumed. The statement is in `lean/Challenge.lean`; see `lean/README.md`. "Preserves the curve" is defined there through the equation of the curve, and its equivalence with the point-set version is not formalized. The Lean code was also written with AI assistance (Claude), and no human review of it is recorded.
+
+The statement is registered on Palomar as [PALOMAR-2026-12-16-000041 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000041&version=1) (16 December 2026), at commit `91ebdf5` on Lean and Mathlib v4.36.0. Palomar's Comparator found that `lean/Solution.lean` proves `lean/Challenge.lean`, checked by Lean's kernel and by the independent kernels con-ron and nanoda. Its automated review, which is not human peer review, identified no problems.
 
 ## The question
 
