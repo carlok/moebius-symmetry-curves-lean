@@ -1,5 +1,5 @@
 # lean-proof-guard configuration (https://github.com/carlok/lean-proof-guard, Apache-2.0).
-# Called from .github/workflows/lean-proof-guard.yml at commit ea67ea5 (0.2.1 plus the ctorIdx fix of PR #4). Unknown keys are an error.
+# Called from .github/workflows/lean-proof-guard.yml at commit b00ac5d (0.2.2). Unknown keys are an error.
 
 [project]
 # The Lake package is lean/, not the repository root. The guard runs every command from it, so

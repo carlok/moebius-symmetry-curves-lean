@@ -71,7 +71,7 @@ podman run --rm -v "$PWD/code":/work:Z -w /work msc python3 n6_char0.py         
 ## Status
 
 - Sections 1–4: two AI referees found no error. Section 5: one AI referee, five small gaps repaired. Section 6: no referee yet.
-- Lean 4: not started; see `lean/ONBOARDING_PROMPT.md`. Depends on `github.com/carlok/curve-symmetry-lean`.
+- Lean 4: done, on Lean and Mathlib v4.36.0; see "Formalized in Lean" above. Registered on Palomar as PALOMAR-2026-12-16-000041, and merged into the Lean Pool as `LeanPool.MoebiusSymmetry` ([LeanPool/lean-pool#1346](https://github.com/LeanPool/lean-pool/pull/1346)). Depends on `github.com/carlok/curve-symmetry-lean`.
 - Licence: code and everything outside `paper/` under MIT (`LICENSE`); the paper under CC BY 4.0 (`LICENSE-paper`).
 
 ## How to cite
